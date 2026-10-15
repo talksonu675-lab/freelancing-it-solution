@@ -1,0 +1,27 @@
+{
+  "name": "freelancing-it-solution",
+  "version": "1.0.0",
+  "description": "Freelancing IT Solution - Technical Consulting & Support",
+  "scripts": {
+    "dev": "python3 -m http.server 8000",
+    "test": "echo \"No tests specified\" && exit 0"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/talksonu675-lab/freelancing-it-solution.git"
+  },
+  "keywords": [
+    "it-solutions",
+    "technical-consulting",
+    "freelancing"
+  ],
+  "author": "",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/talksonu675-lab/freelancing-it-solution/issues"
+  },
+  "homepage": "https://github.com/talksonu675-lab/freelancing-it-solution#readme",
+  "dependencies": {
+    "@vercel/speed-insights": "^2.0.0"
+  }
+}
